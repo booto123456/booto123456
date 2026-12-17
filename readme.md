@@ -1,4 +1,4 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Thankit Sumanapan
+[Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Thankit Sumanapan
 ==========================================================================================================================================
 
 Web Developer and Designer
@@ -22,3 +22,4 @@ Web Developer and Designer
 <a href="http://www.github.com/booto123456"><img src="https://github-readme-streak-stats.herokuapp.com/?user=booto123456&stroke=0f172a&background=1c1917&ring=3382ed&fire=3382ed&currStreakNum=0f172a&currStreakLabel=3382ed&sideNums=0f172a&sideLabels=0f172a&dates=0f172a&hide_border=true" /></a>
 
 <a href="https://github.com/booto123456" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=booto123456&langs_count=10&title_color=3382ed&text_color=0f172a&icon_color=14b8a6&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>"# booto123456" 
+](https://discord.com/users/348445794757640203)
